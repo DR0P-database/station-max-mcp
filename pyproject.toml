@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "station-max-mcp"
+version = "0.1.0"
+description = "Zero-dependency modular Python MCP server for Yandex Station Max (YNDX-0008 / Android 9) — supports stdio on-device and Streamable HTTP"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "DR0P-database" }]
+keywords = ["mcp", "yandex-station-max", "quasar-bridge", "smarttube", "android-tv"]
+
+[project.scripts]
+station-max-mcp = "station_max_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
